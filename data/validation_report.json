@@ -1,0 +1,478 @@
+{
+  "generated_at": "2026-12-20T10:50:13Z",
+  "version": "4.0",
+  "status": "PASS",
+  "checks": {
+    "invalid_geometries_after_fix": 0,
+    "broken_refs": 0,
+    "invalid_edition_urls": 0,
+    "out_of_bounds_coords": 0,
+    "brueckner_1867_census_parity": true,
+    "brueckner_1867_totals": {
+      "Gera": 38147,
+      "Schleiz": 27368,
+      "Lobenstein-Ebersdorf": 22359
+    },
+    "zero_modern_violations": 0,
+    "modern_violations_found": [],
+    "geojson_export_count": 12,
+    "core_js_mb": 6.872,
+    "core_under_7_5mb": true,
+    "dossiers_js_mb": 6.38,
+    "dossiers_under_8_0mb": true,
+    "total_js_mb": 13.252
+  },
+  "counts": {
+    "villages_fluren": 177,
+    "places_total": 269,
+    "territories": 5,
+    "justizaemter": 8,
+    "parochien": 70,
+    "parish_links": 131,
+    "parish_links_cross_border": 43,
+    "forstreviere": 26,
+    "geology_zones": 8,
+    "dialect_zones": 3,
+    "rivers": 47,
+    "ponds_mapped": 220,
+    "ponds_documented_1870": 2262,
+    "watersheds": 2,
+    "thematic_features": 3493,
+    "historical_events": 1111,
+    "wuestungen": 77,
+    "cited_pages": 645,
+    "quotes_total": 7387,
+    "quotes_places": 6001,
+    "quotes_rivers": 482,
+    "quotes_ponds": 873,
+    "quotes_watersheds": 31,
+    "entity_index_size": 510,
+    "point_layers": {
+      "elevation_peaks": 589,
+      "climate_stations": 9,
+      "flora_fauna": 504,
+      "crops_estates": 130,
+      "livestock_ponds": 147,
+      "mining_hammers": 72,
+      "industry_mills": 204,
+      "institutions_monuments": 544,
+      "wuestungen_sagen": 183,
+      "historical_events": 1111
+    },
+    "population_1867_total": 87874
+  },
+  "reference_resolution_stats": {
+    "v4_inputs_loaded": {
+      "edition_resolved": true,
+      "water_dossiers": true,
+      "resolved_landmarks": true
+    },
+    "total_quotes_resolved": 7387,
+    "places_with_quotes": 269,
+    "places_total": 269,
+    "places_quote_coverage_pct": 100.0,
+    "fluren_with_quotes": 177,
+    "fluren_total": 177,
+    "fluren_quote_coverage_pct": 100.0,
+    "edition_pages_cited": 645,
+    "edition_pages_total": 856,
+    "edition_coverage_pct": 75.4,
+    "rivers_documented": 47,
+    "rivers_with_quotes": 47,
+    "ponds_documented": 220,
+    "ponds_with_quotes": 220,
+    "watersheds_documented": 2,
+    "landmarks_added_from_resolver": 1050,
+    "landmarks_added_by_layer": {
+      "institutions_monuments": 163,
+      "flora_fauna": 346,
+      "mining_hammers": 21,
+      "elevation_peaks": 343,
+      "livestock_ponds": 37,
+      "wuestungen_sagen": 37,
+      "industry_mills": 59,
+      "crops_estates": 44
+    },
+    "edition_quotes_added": 4462,
+    "entity_index_size": 510,
+    "total_references_and_features": 11147
+  },
+  "v3_to_v4_gains": {
+    "thematic_features": {
+      "v3": 2455,
+      "v4": 3493,
+      "delta": 1038
+    },
+    "quotes_total": {
+      "v3": 682,
+      "v4": 7387,
+      "delta": 6705
+    },
+    "places_without_quotes": {
+      "v3": 83,
+      "v4": 0,
+      "delta": -83
+    },
+    "cited_pages": {
+      "v3": 405,
+      "v4": 645,
+      "delta": 240
+    },
+    "rivers_with_dossiers": {
+      "v3": 0,
+      "v4": 47,
+      "delta": 47
+    },
+    "ponds_with_dossiers": {
+      "v3": 0,
+      "v4": 220,
+      "delta": 220
+    },
+    "entity_index_size": {
+      "v3": 0,
+      "v4": 510,
+      "delta": 510
+    },
+    "point_layers": {
+      "elevation_peaks": {
+        "v3": 257,
+        "v4": 589,
+        "delta": 332
+      },
+      "climate_stations": {
+        "v3": 9,
+        "v4": 9,
+        "delta": 0
+      },
+      "flora_fauna": {
+        "v3": 158,
+        "v4": 504,
+        "delta": 346
+      },
+      "crops_estates": {
+        "v3": 86,
+        "v4": 130,
+        "delta": 44
+      },
+      "livestock_ponds": {
+        "v3": 110,
+        "v4": 147,
+        "delta": 37
+      },
+      "mining_hammers": {
+        "v3": 51,
+        "v4": 72,
+        "delta": 21
+      },
+      "industry_mills": {
+        "v3": 145,
+        "v4": 204,
+        "delta": 59
+      },
+      "institutions_monuments": {
+        "v3": 381,
+        "v4": 544,
+        "delta": 163
+      },
+      "wuestungen_sagen": {
+        "v3": 147,
+        "v4": 183,
+        "delta": 36
+      },
+      "historical_events": {
+        "v3": 1111,
+        "v4": 1111,
+        "delta": 0
+      }
+    }
+  },
+  "geometry_layers": [
+    {
+      "layer": "fluren_1870",
+      "feature_count": 177,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "territories_1870",
+      "feature_count": 5,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "justizaemter_1870",
+      "feature_count": 8,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "parochien_1870",
+      "feature_count": 70,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "geology_1870",
+      "feature_count": 8,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "forests_organic_1870",
+      "feature_count": 26,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "dialect_zones_1870",
+      "feature_count": 3,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "contours_50m",
+      "feature_count": 12,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "relief_contours",
+      "feature_count": 6,
+      "invalid_before_fix": 1,
+      "invalid_after_fix": 0,
+      "repaired": 1,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "rivers_hq",
+      "feature_count": 47,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "ponds_hq",
+      "feature_count": 220,
+      "invalid_before_fix": 4,
+      "invalid_after_fix": 0,
+      "repaired": 4,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "watershed_divide",
+      "feature_count": 2,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "transport_1870",
+      "feature_count": 13,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "dialect_isoglosses",
+      "feature_count": 4,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    },
+    {
+      "layer": "parish_links_1870",
+      "feature_count": 131,
+      "invalid_before_fix": 0,
+      "invalid_after_fix": 0,
+      "repaired": 0,
+      "out_of_bounds": 0,
+      "empty_dropped": 0
+    }
+  ],
+  "geojson_exports_bytes": {
+    "fluren_1870_organic.geojson": 706196,
+    "territories_1870.geojson": 107843,
+    "justizaemter_1870.geojson": 131337,
+    "parochien_1870.geojson": 317579,
+    "parish_links_1870.geojson": 64973,
+    "geology_1870.geojson": 179763,
+    "forests_organic_1870.geojson": 342657,
+    "dialect_zones_1870.geojson": 115982,
+    "contours_50m.geojson": 224983,
+    "rivers_watershed.geojson": 211875,
+    "transport_1870.geojson": 12769,
+    "thematic_points.geojson": 3388390
+  },
+  "bivariate_summary": {
+    "biv_elev_growth": {
+      "n_classified": 151,
+      "x_breaks": [
+        279.7,
+        483.0
+      ],
+      "y_breaks": [
+        119.1,
+        231.7
+      ],
+      "cell_counts": {
+        "1-1": 16,
+        "0-2": 16,
+        "0-0": 12,
+        "1-2": 19,
+        "0-1": 18,
+        "1-0": 14,
+        "2-1": 16,
+        "2-0": 25,
+        "2-2": 15
+      }
+    },
+    "biv_elev_toponym": {
+      "n_classified": 176,
+      "x_breaks": [
+        279.7,
+        483.0
+      ],
+      "y_breaks": [
+        0,
+        1,
+        2
+      ],
+      "cell_counts": {
+        "1-1": 33,
+        "0-1": 18,
+        "0-0": 39,
+        "1-0": 26,
+        "0-2": 1,
+        "2-1": 35,
+        "2-0": 16,
+        "2-2": 8
+      }
+    },
+    "biv_pop_livestock": {
+      "n_classified": 172,
+      "x_breaks": [
+        52.1,
+        78.9
+      ],
+      "y_breaks": [
+        114.8,
+        200.9
+      ],
+      "cell_counts": {
+        "0-2": 32,
+        "2-0": 35,
+        "2-1": 13,
+        "2-2": 9,
+        "1-2": 16,
+        "0-1": 20,
+        "1-1": 24,
+        "1-0": 18,
+        "0-0": 5
+      }
+    },
+    "biv_flur_industry": {
+      "n_classified": 169,
+      "x_breaks": [
+        1004.9,
+        1826.5
+      ],
+      "y_breaks": [
+        0,
+        1,
+        2
+      ],
+      "cell_counts": {
+        "0-0": 16,
+        "0-2": 19,
+        "2-2": 37,
+        "1-0": 11,
+        "0-1": 22,
+        "1-1": 17,
+        "1-2": 28,
+        "2-1": 17,
+        "2-0": 2
+      }
+    }
+  },
+  "theses_summary": [
+    {
+      "num": "I",
+      "id": "thesis_elevation_toponymy",
+      "title_de": "Höhenstufung der Besiedlung",
+      "metric_value": "ρ = +0,36 (+273 m)",
+      "stat_note_de": "Kruskal-Wallis H = 24,34, p = 5,177e-06; Slaw. 282,0 m vs. Altdt. 431,0 m vs. Rodung 555,0 m"
+    },
+    {
+      "num": "II",
+      "id": "thesis_geology_landuse_mining",
+      "title_de": "Geognosie prägt Boden, Wald & Gewerbe",
+      "metric_value": "44,2 % vs. 14,1 %",
+      "stat_note_de": "61/72 Bergbau- & Hammerstandorte im Schiefergebirge; Zechstein 16,0 % / Rothliegendes 6,6 % Wald"
+    },
+    {
+      "num": "III",
+      "id": "thesis_two_paths_growth",
+      "title_de": "Zwei Wege des Wachstums 1647–1867",
+      "metric_value": "+355% / +245% / +197%",
+      "stat_note_de": "Dorf-Mediane: Gera +187,1 %, Lobenstein-Ebersdorf +189,8 %, Schleiz +110,1 % (n = 151 Orte)"
+    },
+    {
+      "num": "IV",
+      "id": "thesis_water_infrastructure",
+      "title_de": "Wasser als vorindustrielle Infrastruktur",
+      "metric_value": "207 / 37 / 2.262",
+      "stat_note_de": "8 Flößereigewässer; 47 kartierte & vollständig erschlossene Fließgewässer"
+    },
+    {
+      "num": "V",
+      "id": "thesis_crises_wuestungen",
+      "title_de": "Wüstungen, Kriege & Stadtbrände (1300–1870)",
+      "metric_value": "77 / 154 / 70 / 31",
+      "stat_note_de": "1.111 georeferenzierte Geschichtsereignisse (999–1870); Krisenhäufung im 15., 17. und frühen 19. Jh."
+    },
+    {
+      "num": "VI",
+      "id": "thesis_entangled_territories_culture",
+      "title_de": "Verflochtene Kultur- und Herrschaftsräume",
+      "metric_value": "5 / 70 (23) / 3",
+      "stat_note_de": "131 Parochie-Filial-Verbindungen (43 grenzüberschreitend), Ø Kirchweg 2,26 km"
+    }
+  ],
+  "broken_refs_sample": [],
+  "invalid_urls_sample": [],
+  "out_of_bounds_sample": []
+}

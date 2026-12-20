@@ -1,0 +1,88 @@
+Dual Licence — Reuss 1870 Historical Handatlas v4
+
+This repository contains two categories of material under separate open licences:
+
+1. Source Code (MIT Licence)
+   Applies to all software source code in `site/` (HTML, CSS, JavaScript),
+   `scripts/` (Python data, reference resolution, and build pipelines), and
+   `tools/` (verification scripts), excluding vendored third-party libraries
+   and fonts listed below.
+
+2. Historical GIS Datasets & Documentation (CC BY 4.0)
+   Applies to all compiled historical datasets, resolved reference indices,
+   GeoJSON layers, cross-book analytical tables, and documentation in `data/`,
+   `geo/`, `site/data/`, `README.md`, `DESIGN.md`, and `ARCHITECTURE_V4.md`.
+
+-------------------------------------------------------------------------------
+PART 1: MIT LICENCE (SOURCE CODE)
+-------------------------------------------------------------------------------
+
+Copyright (c) 2026 Maelkolb
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+PART 2: CREATIVE COMMONS ATTRIBUTION 4.0 INTERNATIONAL (DATA & DOCUMENTATION)
+-------------------------------------------------------------------------------
+
+Compiled historical GIS data, resolved edition reference indices, cross-book
+analytical tables, and documentation are licensed under the Creative Commons
+Attribution 4.0 International Licence (CC BY 4.0).
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt this material for any purpose, provided that
+you give appropriate credit to the author and to the underlying historical and
+cartographic sources listed below, provide a link to the licence, and indicate
+if changes were made.
+
+-------------------------------------------------------------------------------
+PART 3: SOURCES & THIRD-PARTY ATTRIBUTIONS (PURE 1870 CORPUS)
+-------------------------------------------------------------------------------
+
+- Primary Historical Source (Public Domain):
+  Georg Brückner, *Volks- und Landeskunde des Fürstenthums Reuß j. L.*,
+  Gera: Friedrich Eugen Köhler, 1870. Digitised copy provided by the
+  Bayerische Staatsbibliothek München (BSB München).
+
+- Digital Text Edition (CC BY 4.0):
+  Thuringia Digital Edition — Georg Brückner (1870),
+  https://maelkolb.github.io/Thuringia-digital-edition/
+
+- Elevation & Shaded Relief (Open Topographic Data):
+  Mapzen / AWS Open Data Terrain Tiles (Terrarium DEM), incorporating SRTM,
+  GMTED, and EU-DEM open elevation data, processed solely for historical
+  hillshade relief, 50 m contours, and elevation transects.
+
+- Hydrography, Cadastral & Historical Base Geometry (ODbL 1.0):
+  OpenStreetMap contributors (https://www.openstreetmap.org/copyright),
+  adapted to reconstruct 1870 municipal Fluren, organic Forstreviere,
+  watercourses, historical ponds, and pre-1870 Chausseen and railways.
+
+- Gazetteer & Historical Place Concordances:
+  GeoNames (https://www.geonames.org/, CC BY 4.0) and Wikidata
+  (https://www.wikidata.org/, CC0 1.0).
+
+- Mapping Library (BSD 2-Clause Licence):
+  Leaflet 1.9.4 (https://leafletjs.com/), Copyright (c) 2010-2023
+  Volodymyr Agafonkin. Vendored locally under `site/vendor/leaflet/`.
+
+- Typography (SIL Open Font License 1.1):
+  Source Serif 4 and Source Sans 3 (Adobe) and IBM Plex Mono (IBM),
+  vendored locally under `site/vendor/fonts/`.
